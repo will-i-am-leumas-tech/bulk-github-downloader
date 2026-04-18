@@ -1,0 +1,6 @@
+name,repo,notes
+Node,https://github.com/nodejs/node.git,core runtime
+Express,https://github.com/expressjs/express.git,web framework
+Axios,https://github.com/axios/axios.git,http client
+Chalk,git@github.com:chalk/chalk.git,terminal colors
+Lodash,https://github.com/lodash/lodash.git,utility library

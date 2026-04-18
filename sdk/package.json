@@ -1,0 +1,10 @@
+{
+  "name": "bulk-git-sdk",
+  "version": "1.0.0",
+  "description": "Reusable SDK for extracting and cloning git repositories from JSON documents",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node -e \"console.log('No tests yet')\""
+  }
+}

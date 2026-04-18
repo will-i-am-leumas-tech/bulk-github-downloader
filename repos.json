@@ -1,0 +1,19 @@
+{
+  "groupA": [
+    {
+      "name": "Node",
+      "repo": "https://github.com/nodejs/node.git"
+    },
+    {
+      "name": "Express",
+      "url": "https://github.com/expressjs/express.git"
+    }
+  ],
+  "nested": {
+    "tools": [
+      "https://github.com/axios/axios.git",
+      "clone this one too git@github.com:chalk/chalk.git"
+    ]
+  },
+  "notes": "Random embedded repo: https://github.com/lodash/lodash.git"
+}
